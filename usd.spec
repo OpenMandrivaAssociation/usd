@@ -4,7 +4,7 @@
 Summary:	Universal Scene Description (OpenUSD)
 Name:		usd
 Version:	26.08
-Release:	1
+Release:	2
 Group:		Graphics
 License:	TOST-1.0
 URL:		https://openusd.org/
